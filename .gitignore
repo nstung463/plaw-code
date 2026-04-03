@@ -1,0 +1,8 @@
+.claude
+.codex
+claude-code-source/
+.env
+plan/
+
+__pycache__/
+*.pyc

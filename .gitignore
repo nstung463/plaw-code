@@ -3,6 +3,10 @@
 claude-code-source/
 .env
 plan/
+plans/
+AGENTS.md
+CLAUDE.md
+debug.py
 
 __pycache__/
 *.pyc

@@ -1,4 +1,6 @@
-# plaw-code, Rebuilt in Python
+# plaw-code
+
+Build your own AI coding agent in Python.
 
 ### A clean-room, hackable AI coding agent framework for people who want to open the black box.
 
@@ -7,13 +9,24 @@
 [![Type Safety](https://img.shields.io/badge/types-mypy%20strict-2F74C0.svg)](./pyproject.toml)
 [![Lint](https://img.shields.io/badge/lint-ruff-46A6F7.svg)](./pyproject.toml)
 
-Build an agent. Watch it think in loops. Extend every tool call.
+Build your own AI coding agent in Python.
+
+Watch it think in loops. Control every tool call. Understand every step.
+
 If you are serious about AI coding systems, this is the Python codebase to fork.
 Star it now, audit it later. You will want this in your toolbox. 
 
 This is not a toy wrapper. It is an agent framework with an explicit runtime loop, tool orchestration, and extension points you can actually reason about.
 
-## 🚧 Project Statuss, this is a great time to explore, experiment, and contribute.
+## 🚧 Early Stage
+
+This project is under active development.
+
+Core architecture is in place, but many features are still evolving and may change rapidly.
+
+Expect rough edges — but also rapid progress.
+
+If you're interested in AI coding agents, this is the best time to explore, experiment, and contribute.
 
 ## Why This Project Exists
 
@@ -27,15 +40,23 @@ This project exists to provide a clean-room implementation inspired by modern AI
 
 ## Features
 
+- Explicit agent loop with runtime orchestration
+- Tool calling (shell, file edits, web, notebooks)
 - Agent-first architecture, not a thin CLI wrapper
-- Multi-turn query loop with runtime orchestration
-- Tool calling for shell, file edits, search, web fetch/search, and notebooks
 - Permission layer for controlled tool execution
 - MCP integration for external tools/prompts/resources
 - Extensible provider layer (Anthropic, OpenAI, Gemini, OpenRouter, Ollama, Azure)
 - Session history + metadata for resume, tagging, and summaries
 - Textual TUI + CLI commands for interactive and scripted workflows
 - Strong quality gates (pytest, ruff, mypy strict)
+
+## What Makes This Different
+
+- Not a wrapper: exposes the full agent loop
+- Not a black box: every decision is inspectable
+- Not locked-in: bring your own model, tools, and workflows
+
+This is a framework you can understand, not just use.
 
 ## Architecture
 
@@ -144,15 +165,9 @@ If you are building agents in public, this project is built for you.
 
 ## Disclaimer
 
-This project is an independent, clean-room implementation and is not plaw-code.
-It is not affiliated with, endorsed by, or published by Anthropic.
+This project is an independent, clean-room implementation inspired by modern AI coding systems.
 
-
-This project is an active work in progress.
-
-Core architecture is in place, but some features are still evolving and not yet production-ready.
-
-If you're interested in AI coding agent
+It is not affiliated with, endorsed by, or associated with Anthropic or Claude Code.
 
 ## Thanks
 
